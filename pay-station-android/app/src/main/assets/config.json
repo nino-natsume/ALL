@@ -1,0 +1,8 @@
+{
+  "baseUrl": "https://pay.107211.xyz",
+  "title": "次元星域收款台",
+  "currency": "CNY",
+  "methods": ["alipay", "usdt", "stripe"],
+  "fees": { "alipay": "1.1%", "usdt": "0.5%", "stripe": "5.65% + ¥1.71" },
+  "note": "支付配置、订单与收款日志均来自线上 Worker + KV + store D1，APK 内不保存任何密钥"
+}
