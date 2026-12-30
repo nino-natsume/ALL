@@ -4,7 +4,7 @@
     <uses-permission android:name="android.permission.CAMERA" />
     <application
         android:label="次元星域收款台"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/ic_launcher_adaptive"
         android:theme="@style/AppTheme"
         android:usesCleartextTraffic="false">
         <activity
